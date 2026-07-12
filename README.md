@@ -154,4 +154,4 @@ Thank you for being part of the journey.
 — Mohammed
 Founder & Product Lead
 
-(Handbook ~)[https://edupay-handbook.vercel.app/]
+[Handbook ~](https://edupay-handbook.vercel.app/)
