@@ -31,6 +31,7 @@ export default function FoundingTeamCharter() {
             How we build EduPay together.
           </p>
         </div>
+        <link rel="icon" href="/favicon.ico" sizes="any" />
       </header>
 
       {/* Main content */}
