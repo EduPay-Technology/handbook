@@ -143,23 +143,6 @@ As EduPay grows, opportunities for partnership, revenue sharing, or equity-based
 
 ---
 
-## Repository Structure
-
-```text
-Mission/
-Vision/
-Founding-Team-Charter/
-Engineering/
-Architecture/
-Roadmap/
-Onboarding/
-Decisions/
-Meeting-Notes/
-Contributing/
-```
-
----
-
 ## Welcome
 
 Building great software starts with building a great team.
@@ -170,3 +153,5 @@ Thank you for being part of the journey.
 
 — Mohammed
 Founder & Product Lead
+
+(Handbook ~)[https://edupay-handbook.vercel.app/]
