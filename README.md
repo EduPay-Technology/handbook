@@ -151,7 +151,7 @@ Whether you're writing code, designing interfaces, reviewing pull requests, impr
 
 Thank you for being part of the journey.
 
-— Mohammed
-Founder & Product Lead
-
 [Handbook ~](https://edupay-handbook.vercel.app/)
+
+---
+© 2026 EduPay
