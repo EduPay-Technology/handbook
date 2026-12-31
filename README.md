@@ -1,157 +1,42 @@
 # EduPay Handbook
 
-Welcome to the EduPay Handbook.
+[Founding team charter](https://edupay-handbook.vercel.app/) · [Developer setup](docs/development.md) · [Product roadmap](docs/roadmap.md) · [Contributing](CONTRIBUTING.md)
 
-This repository contains the principles, documentation, engineering guidelines, and onboarding resources used by the EduPay founding team.
+EduPay helps Moroccan schools spend less time on administration. Our first product goal is simple. A school secretary should be able to find a student, record a partial payment and print a receipt in under a minute. The accountant should be able to explain every centime at closing time.
 
-If you're joining the project, this is the first place to start.
+**This repository runs the public charter site.** The school platform, its security controls and the later family services are planned work. Running this repository starts the handbook. It requires no school records, payment credentials or database.
 
----
+## Run the handbook
 
-## About EduPay
+Use Node.js 22 or 24 with npm. From the repository root, run
 
-EduPay is building the **Modern Operating System for Schools**.
+```sh
+npm ci
+npm run dev
+```
 
-Our mission is to simplify school operations by bringing together student management, tuition payments, parent communication, reporting, and financial insights into one secure platform.
+Open [localhost:3000](http://localhost:3000) with JavaScript enabled. For type checks, production builds and known limitations, see the [development guide](docs/development.md).
 
-Our long-term vision extends beyond a single application. We aim to build the digital infrastructure connecting schools, parents, students, and educational services across emerging markets.
+## Find the right document
 
----
+| I want to… | Start here |
+| --- | --- |
+| Change the charter, styles or metadata | [Repository guide](docs/development.md) |
+| Pick work and understand release boundaries | [MVP and future sprints](docs/roadmap.md) |
+| Design a service, data model or API | [Proposed architecture and contracts](docs/architecture.md) |
+| Implement fees, payments or cash close | [Finance rules and examples](docs/finance.md) |
+| Design for French and Arabic users | [Design and accessibility](docs/design.md) |
+| Protect school and family information | [Security and privacy requirements](docs/security.md) |
+| Verify a change | [Test plan](docs/testing.md) |
+| Prepare a pilot, restore or rollback | [Operations guide](docs/operations.md) |
+| Submit work or document a decision | [Contributor workflow](CONTRIBUTING.md) |
 
-## Our Mission
+## How we work
 
-Help schools spend less time on administration and more time on education.
+We are a founder-led team of early collaborators. We value ownership, transparency, respect, curiosity, craftsmanship and continuous improvement. We act on small, testable ideas, favor quality over quantity and put the team ahead of individual credit.
 
----
+Contributors set their availability, communicate changes early and review each other's work. The founder makes final product and technical decisions after hearing the team. We recognize contributions publicly. Any future partnership, revenue sharing or equity arrangement requires a separate discussion and agreement.
 
-## Our Vision
+This repository is public. Use fictional examples and keep private records, credentials and sensitive reports out of commits, issues and screenshots.
 
-We're not building another CRUD application.
-
-We're building technology that schools can depend on every day.
-
-EduPay is evolving toward an ecosystem that connects:
-
-* Schools
-* Parents
-* Students
-* Mobile applications
-* Digital payments
-* AI-powered educational tools
-
----
-
-## Current Stage
-
-* Early-stage startup
-* Founder-led
-* Pre-revenue
-* Open to founding collaborators
-* Built in public
-* Long-term product vision
-
----
-
-## Core Values
-
-* Ownership
-* Transparency
-* Respect
-* Curiosity
-* Continuous Learning
-* Craftsmanship
-* Team over Ego
-* Bias for Action
-
----
-
-## Engineering Principles
-
-We believe software should be:
-
-* Readable
-* Maintainable
-* Well documented
-* Properly reviewed
-* Tested whenever possible
-* Built with long-term thinking
-
-Every Pull Request should improve the project.
-
----
-
-## Communication
-
-Our primary communication channels are:
-
-* Discord — daily communication
-* GitHub Issues — planning and tasks
-* Pull Requests — code review
-* Weekly team meeting — product updates and discussion
-
-When in doubt, communicate early.
-
----
-
-## Decision Making
-
-Every contributor is encouraged to:
-
-* Share ideas
-* Challenge assumptions respectfully
-* Propose improvements
-* Participate in discussions
-
-Final product and technical decisions remain the responsibility of the founder after considering feedback from the team.
-
----
-
-## Expectations
-
-EduPay is currently a collaborative project.
-
-This is **not** a traditional full-time job.
-
-There are no fixed working hours.
-
-We value consistency over intensity.
-
-If you're unavailable, communicate it.
-
-If you commit to something, do your best to deliver it.
-
----
-
-## Recognition
-
-Every contributor plays an important role in building EduPay.
-
-Contributors will be acknowledged publicly through project documentation, GitHub, launch materials, and future company resources.
-
-As EduPay grows, opportunities for partnership, revenue sharing, or equity-based collaboration may be discussed transparently based on long-term contribution and impact.
-
----
-
-## Roadmap
-
-* School Platform
-* Parent Portal
-* Mobile Applications
-* Online Payments
-* AI Features
-* Educational Ecosystem
-
----
-
-## Welcome
-
-Building great software starts with building a great team.
-
-Whether you're writing code, designing interfaces, reviewing pull requests, improving documentation, or sharing ideas, your contribution helps move EduPay forward.
-
-Thank you for being part of the journey.
-
-[Handbook ~](https://edupay-handbook.vercel.app/)
-
----
 © 2026 EduPay
